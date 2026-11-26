@@ -1,5 +1,7 @@
 # Product
 
+nano.club is designed and built by Eshan Jain. Live at https://nanoclub-three.vercel.app.
+
 ## Register
 
 product

@@ -17,7 +17,7 @@ function campaign(c: Omit<Campaign, 'deliverables' | 'publicationDate' | 'closeo
   };
 }
 
-const ME = 'Abhishek Jain';
+const ME = 'Eshan Jain';
 
 export function buildSeed(): Persisted {
   const campaigns: Campaign[] = [

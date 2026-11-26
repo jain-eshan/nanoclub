@@ -1,7 +1,7 @@
 import type { Agreement, Campaign, Status, Task } from './types';
 import { STATUSES } from './types';
 
-export const CURRENT_USER = 'Abhishek Jain';
+export const CURRENT_USER = 'Eshan Jain';
 export const STORAGE_KEY = 'campaign-desk:v2';
 
 const pad = (n: number) => String(n).padStart(2, '0');
